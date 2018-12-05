@@ -12,6 +12,8 @@
 * Assault Rifles
 * Submachine Guns
 * Light Machine Guns
+* Sniper Rifles
 * Shotguns
 * Pistols
+* Machine Pistols
 * Launchers
