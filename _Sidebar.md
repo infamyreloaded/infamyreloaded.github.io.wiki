@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki)
 * Installing the Modpack
   * Dedicating more RAM
 ### User Commands
