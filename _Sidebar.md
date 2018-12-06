@@ -36,7 +36,21 @@
 * Sniper Rifles
 * Shotguns
 * Pistols
-  *
+  * Colt
+  * Colt Python
+  * Desert Eagle
+  * Gold Desert Eagle
+  * Glock
+  * Jury Autorevolver
+  * Luger
+  * Makarov
+  * M1911 Colt .45
+  * M9
+  * SIG P226
+  * SIG P232
+  * Type 14
+  * USP .45
+  * Webley
 * Launchers
   * Bazooka
   * FIM-92 Stinger
