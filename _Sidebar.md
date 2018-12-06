@@ -14,7 +14,7 @@
 * Assault Rifles
   * A-91
   * ACR
-  * AK47
+  * [AK47](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#ak47)
   * AUG
   * FN SCAR
   * G36C
