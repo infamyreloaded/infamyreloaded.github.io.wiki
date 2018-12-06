@@ -13,6 +13,7 @@
 ### Weapon Skins
 * Assault Rifles
   * AK47
+* Semi-auto Rifle
 * Submachine Guns
 * Light Machine Guns
 * Sniper Rifles
