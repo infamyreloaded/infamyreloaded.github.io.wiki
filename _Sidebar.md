@@ -1,4 +1,6 @@
 * Home
+* Installing the Modpack
+  * Dedicating more RAM
 ### User Commands
 * Basic Commands
 * Factions
@@ -10,6 +12,7 @@
 * Example 1
 ### Weapon Skins
 * Assault Rifles
+  * AK47
 * Submachine Guns
 * Light Machine Guns
 * Sniper Rifles
