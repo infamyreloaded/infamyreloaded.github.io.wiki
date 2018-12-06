@@ -26,6 +26,21 @@
   * STG44
 * Semi-auto Rifle
 * Submachine Guns
+  * AK74
+  * Bizon
+  * FMG-9
+  * M3A1 Grease Gun
+  * Mini-Uzi
+  * MP5
+  * MP5K
+  * MP7
+  * MP40
+  * P90
+  * PPSH-41
+  * Skorpion
+  * Sten
+  * Thompson
+  * Type 100
 * Light Machine Guns
   * FG42
   * L86 LSW
@@ -35,6 +50,17 @@
   * RPK
 * Sniper Rifles
 * Shotguns
+  * AA-12
+  * Double Barrelled Shotgun
+  * Executioner Shotgun
+  * Judge Shotgun
+  * M1014
+  * Model 1887
+  * Olympia
+  * Remington 870
+  * SPAS-12
+  * Trenchgun
+  * W1200
 * Pistols
   * Colt
   * Colt Python
