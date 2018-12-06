@@ -11,7 +11,7 @@
 * Example 1
 * Example 1
 ### Weapon Skins
-* Assault Rifles
+* [Assault Rifles](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs)
   * A-91
   * ACR
   * [AK47](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#ak47)
