@@ -25,6 +25,16 @@
   * SG550
   * STG44
 * Semi-auto Rifle
+  * G3
+  * Gewehr
+  * Kar98k
+  * Lee Enfield
+  * M1 Carbine
+  * M1 Garand
+  * M14
+  * Mosin Nagant
+  * Springfield
+  * Type 38
 * Submachine Guns
   * AK74
   * Bizon
@@ -49,6 +59,17 @@
   * RPD
   * RPK
 * Sniper Rifles
+  * Barrett .50 Cal
+  * Dragonov
+  * Kar98k Sniper
+  * L96
+  * Lee Enfield Sniper
+  * M21
+  * M40A3
+  * Mosin Nagant Sniper
+  * R700
+  * Springfield Sniper
+  * Type 38 Sniper
 * Shotguns
   * AA-12
   * Double Barrelled Shotgun
