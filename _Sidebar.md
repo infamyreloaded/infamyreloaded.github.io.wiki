@@ -36,7 +36,16 @@
 * Sniper Rifles
 * Shotguns
 * Pistols
+  *
 * Launchers
+  * Bazooka
+  * FIM-92 Stinger
+  * GL1 Grenade Launcher
+  * M72 LAW
+  * Panzerfaust 3
+  * Panzerschreck
+  * PIAT
+  * RPG-7
 * Misc
   * Flame Thrower
   * Flare Gun
