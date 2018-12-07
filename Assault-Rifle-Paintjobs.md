@@ -45,6 +45,12 @@
 
 >**Creator(s):** `Turner (_Turner)`
 ### AUG
+### Green
+<img src="https://i.imgur.com/eEo5bq0.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+
 ### FN SCAR
 ### G36C
 ### HK416
