@@ -1,5 +1,27 @@
 
 # ACR
+### Red
+<img src="https://i.imgur.com/qF0tIu8.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+### Aquatic
+<img src="https://i.imgur.com/WDexuGQ.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+### Royal Green
+<img src="https://i.imgur.com/MSg7SBH.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+### Electric
+<img src="https://i.imgur.com/MqTxIIC.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+### Quack Quack
+<img src="https://i.imgur.com/chCZsfa.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
 # AK47
 ### Birch
 <img src="https://i.imgur.com/yBN63JA.jpg" width="700">
