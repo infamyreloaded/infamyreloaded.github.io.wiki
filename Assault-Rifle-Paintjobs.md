@@ -50,8 +50,27 @@
 
 >**Creator(s):** `Flans Mod Creator`
 
-
 ### FN SCAR
+### Green
+<img src="https://i.imgur.com/PvjEWfR.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+### TwoTone
+<img src="https://i.imgur.com/n5A63Kv.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+### Newspaper
+<img src="https://i.imgur.com/p5aIEV9.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+### VroomVroom
+<img src="https://i.imgur.com/WGLtx5S.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+
 ### G36C
 ### HK416
 ### M16A4
