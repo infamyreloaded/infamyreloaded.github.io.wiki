@@ -18,7 +18,7 @@
   * [ACR](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#acr)
   * [AK47](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#ak47)
   * [AUG](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#aug)
-  * [FN SCAR](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#fnscar)
+  * [FN SCAR](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#fn-scar)
   * G36C
   * HK416
   * M16A4
