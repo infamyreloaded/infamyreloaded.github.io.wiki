@@ -11,7 +11,7 @@
 * Example 1
 * Example 1
 ### Weapon Skins
-* Server specific custom weapon skins
+* TWC specific custom weapon skins
 * [Assault Rifles](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs)
   * A-91
   * ACR
