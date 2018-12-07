@@ -19,13 +19,11 @@
   * [AK47](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#ak47)
   * [AUG](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#aug)
   * [FN SCAR](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#fn-scar)
-  * G36C
+  * [G36C](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#g36c)
   * HK416
-  * M16A4
+  * [M16A4](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#m16a4)
   * M4 Carbine
-  * MTAR
-  * SG550
-  * STG44
+  * [MTAR](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#mtar)
 * Semi-auto Rifle
   * G3
   * Gewehr
@@ -35,6 +33,7 @@
   * M1 Garand
   * M14
   * Mosin Nagant
+  * SG550
   * Springfield
   * Type 38
 * Submachine Guns
