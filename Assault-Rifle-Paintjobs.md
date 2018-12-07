@@ -40,7 +40,7 @@
 
 >**Creator(s):** `Flans Mod Creator`
 
-### Confetti [TWC Custom Paintjob]https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/TotalWarCraft-Custom-Weapon-Skins
+### Confetti [TWC Custom Paintjob](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/TotalWarCraft-Custom-Weapon-Skins)
 <img src="https://i.imgur.com/Gt7o1sa.jpg" width="700">
 
 >**Creator(s):** `Turner (_Turner)`
