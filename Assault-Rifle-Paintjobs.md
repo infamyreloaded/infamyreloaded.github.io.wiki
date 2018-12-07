@@ -44,13 +44,13 @@
 <img src="https://i.imgur.com/Gt7o1sa.jpg" width="700">
 
 >**Creator(s):** `Turner (_Turner)`
-### AUG
+# AUG
 ### Green
 <img src="https://i.imgur.com/eEo5bq0.jpg" width="700">
 
 >**Creator(s):** `Flans Mod Creator`
 
-### FN SCAR
+# FN SCAR
 ### Green
 <img src="https://i.imgur.com/PvjEWfR.jpg" width="700">
 
@@ -70,12 +70,36 @@
 
 >**Creator(s):** `Flans Mod Creator`
 
+# G36C
+### Devgru
+<img src="https://i.imgur.com/cWBCbPw.jpg" width="700">
 
-### G36C
-### HK416
-### M16A4
-### M4 Carbine
-### MTAR
-### SG550
-### STG44
+>**Creator(s):** `Flans Mod Creator`
+
+### Prismarine
+<img src="https://i.imgur.com/dZfWs6G.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+# M16A4
+### Green
+<img src="https://i.imgur.com/9fpO3js.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+### Howl
+<img src="https://i.imgur.com/84dmEvy.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+### Orange
+<img src="https://i.imgur.com/0CImvdI.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
+
+# MTAR
+### Green
+<img src="https://i.imgur.com/mLB3pLl.jpg" width="700">
+
+>**Creator(s):** `Flans Mod Creator`
 
