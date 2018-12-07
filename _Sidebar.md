@@ -15,7 +15,7 @@
 
 * [Assault Rifles](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs)
   * A-91
-  * ACR
+  * [ACR](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#acr)
   * [AK47](https://github.com/totalwarcraft/totalwarcraft.github.io/wiki/Assault-Rifle-Paintjobs#ak47)
   * AUG
   * FN SCAR
