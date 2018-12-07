@@ -44,7 +44,13 @@
 <img src="https://i.imgur.com/Gt7o1sa.jpg" width="700">
 
 >**Creator(s):** `Turner (_Turner)`
-
-
-
+### AUG
+### FN SCAR
+### G36C
+### HK416
+### M16A4
+### M4 Carbine
+### MTAR
+### SG550
+### STG44
 
