@@ -22,4 +22,13 @@
 
 >**Creator(s):** `Flans Mod Creator`
 
+>**Creator(s):** `Flans Mod Creator`
+### Confetti
+>**In Case(s):** `Example 1, Example 2`
+<img src="https://i.imgur.com/Gt7o1sa.jpg" width="700">
+
+>**Creator(s):** `Turner (_Turner)`
+
+
+
 
