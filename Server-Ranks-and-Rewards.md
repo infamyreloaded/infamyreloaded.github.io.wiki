@@ -30,7 +30,7 @@
 | `28` | $40,000 | `32x` - TNT |
 | `29` | $40,000 | `4x` - Hoppers |
 | `30` | $40,000 | `1x` - Rankup Crate Key  |
-| `31` | $55,000 | `/kit dyes` - Dyes Kit |
+| `31` | $55,000 | `/kit dye` - Dyes Kit |
 | `32` | $55,000 | 2000 Experience Points |
 | `33` | $55,000 | `5x` - Creeper Spawn Eggs |
 | `34` | $55,000 | `36x` - Obsidian |
