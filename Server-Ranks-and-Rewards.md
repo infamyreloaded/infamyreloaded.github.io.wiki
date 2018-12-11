@@ -1,30 +1,30 @@
 | Rank #  | Cost | Reward(s)
 | ---| ---| ---|
 | `1` | Default | N/A |
-| `2` | $10,000 | N/A |
-| `3` | $10,000 | 2 homes `/sethome` |
-| `4` | $10,000 | N/A |
-| `5` | $10,000 | `/um add` - Add items to the global market. <br>|
-| `6` | $15,000 | N/A |
-| `7` | $15,000 | N/A |
-| `8` | $15,000 | N/A |
+| `2` | $10,000 | `/um` - Buy items from the global market |
+| `3` | $10,000 | 2 homes `/sethome` <br>`32x` - Coal|
+| `4` | $10,000 | `16x` - Iron Ingot |
+| `5` | $10,000 | `/um add` - Add items to the global market. <br>`10x` - Obsidian|
+| `6` | $15,000 | `5x` - TNT |
+| `7` | $15,000 | `6x` - Sticky Piston |
+| `8` | $15,000 | `64x` - Oak Logs |
 | `9` | $15,000 | N/A |
-| `10` | $15,000 | Rankup Crate Key |
+| `10` | $15,000 | Rankup Crate Key<br>`3x` - Diamond |
 | `11` | $25,000 | N/A |
 | `12` | $25,000 | N/A |
 | `13` | $25,000 | N/A |
-| `14` | $25,000 | N/A |
-| `15` | $25,000 | N/A |
-| `16` | $25,000 | N/A |
+| `14` | $25,000 | `1x` - Iron Tool set <br> - Efficiency 3<br> - Unbreaking 2 |
+| `15` | $25,000 | `1x` - Iron Armor Set<br> - Protection 3<br> - Unbreaking 2 |
+| `16` | $25,000 | `5x` - Nametags |
 | `17` | $25,000 | N/A |
 | `18` | $25,000 | N/A |
 | `19` | $25,000 | N/A |
-| `20` | $25,000 | 2 homes `/sethome`<br> Rankup Crate Key  |
+| `20` | $25,000 | Rankup Crate Key<br>2 homes `/sethome` |
 | `21` | $40,000 | N/A |
 | `22` | $40,000 | N/A |
 | `23` | $40,000 | N/A |
 | `24` | $40,000 | N/A |
-| `25` | $40,000 | N/A |
+| `25` | $40,000 | `1x` - Resonant Satchel (Backpack) |
 | `26` | $40,000 | N/A |
 | `27` | $40,000 | N/A |
 | `28` | $40,000 | N/A |
@@ -49,7 +49,7 @@
 | `47` | $70,000 | N/A |
 | `48` | $70,000 | N/A |
 | `49` | $70,000 | N/A |
-| `50` | $70,000 | Rankup Crate Key |
+| `50` | $70,000 | Rankup Crate Key<br>`1x` - Crystal Chest |
 | `51` | $85,000 | N/A |
 | `52` | $85,000 | N/A |
 | `53` | $85,000 | N/A |
@@ -80,7 +80,7 @@
 | `78` | $115,000 | N/A |
 | `79` | $115,000 | N/A |
 | `80` | $115,000 | Rankup Crate Key<br>4 homes `/sethome` |
-| `81` | $130,000 | N/A |
+| `81` | $130,000 | `1x Elytra` |
 | `82` | $130,000 | N/A |
 | `83` | $130,000 | N/A |
 | `84` | $130,000 | N/A |
@@ -99,4 +99,4 @@
 | `97` | $145,000 | N/A |
 | `98` | $145,000 | N/A |
 | `99` | $145,000 | `/craft` - Virtual Crafting Table |
-| `100` | $145,000 | Rankup Crate Key<br>5 homes `/sethome`<br>Dragon Head |
+| `100` | $145,000 | Rankup Crate Key<br>5 homes `/sethome`<br>`1x` - Dragon Head |
