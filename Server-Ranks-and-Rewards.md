@@ -91,7 +91,7 @@
 | `89` | $130,000 | Color codes in chat `&6Awesome!` |
 | `90` | $130,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
 | `91` | $145,000 | `1x` - Weapon Crate |
-| `92` | $145,000 | `1x` - Minigun |
+| `92` | $145,000 | `64x` - Xp Bottles | 
 | `93` | $145,000 | `/kit support` - Support Kit |
 | `94` | $145,000 | `50x` - Tokens |
 | `95` | $145,000 | `1x` - Rankup Crate Key |
