@@ -9,7 +9,7 @@
 | `7` | $15,000 | `6x` - Sticky Piston |
 | `8` | $15,000 | `64x` - Oak Logs |
 | `9` | $15,000 | N/A |
-| `10` | $15,000 | Rankup Crate Key<br>`3x` - Diamond |
+| `10` | $15,000 | `1x` - Rankup Crate Key<br>`3x` - Diamond |
 | `11` | $25,000 | N/A |
 | `12` | $25,000 | N/A |
 | `13` | $25,000 | N/A |
@@ -19,7 +19,7 @@
 | `17` | $25,000 | N/A |
 | `18` | $25,000 | N/A |
 | `19` | $25,000 | N/A |
-| `20` | $25,000 | Rankup Crate Key<br>2 homes `/sethome` |
+| `20` | $25,000 | `1x` - Rankup Crate Key<br>2 homes `/sethome` |
 | `21` | $40,000 | N/A |
 | `22` | $40,000 | N/A |
 | `23` | $40,000 | N/A |
@@ -39,7 +39,7 @@
 | `37` | $55,000 | N/A |
 | `38` | $55,000 | N/A |
 | `39` | $55,000 | N/A |
-| `40` | $55,000 | Rankup Crate Key |
+| `40` | $55,000 | `1x` - Rankup Crate Key |
 | `41` | $70,000 | N/A |
 | `42` | $70,000 | N/A |
 | `43` | $70,000 | N/A |
@@ -49,7 +49,7 @@
 | `47` | $70,000 | N/A |
 | `48` | $70,000 | N/A |
 | `49` | $70,000 | N/A |
-| `50` | $70,000 | Rankup Crate Key<br>`1x` - Crystal Chest |
+| `50` | $70,000 | `1x` - Rankup Crate Key<br>`1x` - Crystal Chest |
 | `51` | $85,000 | N/A |
 | `52` | $85,000 | N/A |
 | `53` | $85,000 | N/A |
@@ -59,7 +59,7 @@
 | `57` | $85,000 | N/A |
 | `58` | $85,000 | N/A |
 | `59` | $85,000 | N/A |
-| `60` | $85,000 | Rankup Crate Key |
+| `60` | $85,000 | `1x` - Rankup Crate Key |
 | `61` | $100,000 | N/A |
 | `62` | $100,000 | N/A |
 | `63` | $100,000 | 3 homes `/sethome` |
@@ -69,7 +69,7 @@
 | `67` | $100,000 | N/A |
 | `68` | $100,000 | N/A |
 | `69` | $100,000 | N/A |
-| `70` | $100,000 | Rankup Crate Key |
+| `70` | $100,000 | `1x` - Rankup Crate Key |
 | `71` | $115,000 | N/A |
 | `72` | $115,000 | N/A |
 | `73` | $115,000 | N/A |
@@ -79,7 +79,7 @@
 | `77` | $115,000 | N/A |
 | `78` | $115,000 | N/A |
 | `79` | $115,000 | N/A |
-| `80` | $115,000 | Rankup Crate Key<br>4 homes `/sethome` |
+| `80` | $115,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
 | `81` | $130,000 | `1x Elytra` |
 | `82` | $130,000 | N/A |
 | `83` | $130,000 | N/A |
@@ -89,7 +89,7 @@
 | `87` | $130,000 | N/A |
 | `88` | $130,000 | N/A |
 | `89` | $130,000 | Color codes in chat `&6Awesome!` |
-| `90` | $130,000 | Rankup Crate Key<br>4 homes `/sethome` |
+| `90` | $130,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
 | `91` | $145,000 | N/A |
 | `92` | $145,000 | N/A |
 | `93` | $145,000 | N/A |
@@ -99,4 +99,4 @@
 | `97` | $145,000 | N/A |
 | `98` | $145,000 | N/A |
 | `99` | $145,000 | `/craft` - Virtual Crafting Table |
-| `100` | $145,000 | Rankup Crate Key<br>5 homes `/sethome`<br>`1x` - Dragon Head |
+| `100` | $145,000 | `1x` - Rankup Crate Key<br>5 homes `/sethome`<br>`1x` - Dragon Head |
