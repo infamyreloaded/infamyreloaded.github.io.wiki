@@ -23,7 +23,7 @@
 | `21` | $40,000 | `3x` - Diamonds |
 | `22` | $40,000 | `1x` - Explosives Crate |
 | `23` | $40,000 | `16x` - Obsidian |
-| `24` | $40,000 | `1x` - Resonant Satchel (Backpack) |
+| `24` | $40,000 | `1x` - Reinforced Satchel (Backpack) |
 | `25` | $40,000 | `1x` - Rankup Crate Key |
 | `26` | $40,000 | `50x` - Tokens |
 | `27` | $40,000 | `64x` - Torches |
@@ -37,11 +37,11 @@
 | `35` | $55,000 | `1x` - Rankup Crate Key |
 | `36` | $55,000 | `50x` - Tokens |
 | `37` | $55,000 | `1x` - Rubber Duck (Ride in style) |
-| `38` | $55,000 | N/A |
+| `38` | $55,000 | `32x` - Iron Ingot |
 | `39` | $55,000 | `1x` - Explosives Crate |
 | `40` | $55,000 | `1x` - Rankup Crate Key |
 | `41` | $70,000 | `1x` - Weapon Crate |
-| `42` | $70,000 | N/A |
+| `42` | $70,000 | `3x` - White Elevator |
 | `43` | $70,000 | N/A |
 | `44` | $70,000 | N/A |
 | `45` | $70,000 | `1x` - Rankup Crate Key |
@@ -57,8 +57,8 @@
 | `55` | $85,000 | `1x` - Rankup Crate Key |
 | `56` | $85,000 | `50x` - Tokens |
 | `57` | $85,000 |  `32x` - TNT  |
-| `58` | $85,000 | N/A |
-| `59` | $85,000 | N/A |
+| `58` | $85,000 | `1x` - Resonant Satchel (Backpack) |
+| `59` | $85,000 | `1x` - Ender Chest |
 | `60` | $85,000 | `1x` - Rankup Crate Key |
 | `61` | $100,000 | `5x` - Creeper Spawn Eggs |
 | `62` | $100,000 | `4x` - Hoppers |
