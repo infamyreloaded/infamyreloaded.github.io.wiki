@@ -79,7 +79,7 @@
 | `77` | $115,000 | N/A |
 | `78` | $115,000 | N/A |
 | `79` | $115,000 | N/A |
-| `80` | $115,000 | 4 homes `/sethome` |
+| `80` | $115,000 | Rankup Crate Key<br>4 homes `/sethome` |
 | `81` | $130,000 | N/A |
 | `82` | $130,000 | N/A |
 | `83` | $130,000 | N/A |
@@ -88,8 +88,8 @@
 | `86` | $130,000 | N/A |
 | `87` | $130,000 | N/A |
 | `88` | $130,000 | N/A |
-| `89` | $130,000 | N/A |
-| `90` | $130,000 |4 homes `/sethome` |
+| `89` | $130,000 | Color codes in chat `&6Awesome!` |
+| `90` | $130,000 | Rankup Crate Key<br>4 homes `/sethome` |
 | `91` | $145,000 | N/A |
 | `92` | $145,000 | N/A |
 | `93` | $145,000 | N/A |
@@ -99,4 +99,4 @@
 | `97` | $145,000 | N/A |
 | `98` | $145,000 | N/A |
 | `99` | $145,000 | `/craft` - Virtual Crafting Table |
-| `100` | $145,000 | 5 homes `/sethome`  |
+| `100` | $145,000 | Rankup Crate Key<br>5 homes `/sethome`<br>Dragon Head |
