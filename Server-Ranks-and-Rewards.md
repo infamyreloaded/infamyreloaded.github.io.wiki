@@ -42,11 +42,11 @@
 | `40` | $55,000 | `1x` - Rankup Crate Key |
 | `41` | $70,000 | `1x` - Weapon Crate |
 | `42` | $70,000 | `3x` - White Elevator |
-| `43` | $70,000 | N/A |
-| `44` | $70,000 | N/A |
+| `43` | $70,000 | `8x` - Sticky Piston |
+| `44` | $70,000 | `3x` - Medkit |
 | `45` | $70,000 | `1x` - Rankup Crate Key |
 | `46` | $70,000 | `50x` - Tokens |
-| `47` | $70,000 | N/A |
+| `47` | $70,000 | `32x` - Lapis Lazuli |
 | `48` | $70,000 | `36x` - Obsidian |
 | `49` | $70,000 | `/kit block` - Block Kit |
 | `50` | $70,000 | `1x` - Rankup Crate Key<br>`50x` - Tokens<br>`1x` - Crystal Chest |
@@ -61,23 +61,23 @@
 | `59` | $85,000 | `1x` - Ender Chest |
 | `60` | $85,000 | `1x` - Rankup Crate Key |
 | `61` | $100,000 | `5x` - Creeper Spawn Eggs |
-| `62` | $100,000 | `4x` - Hoppers |
+| `62` | $100,000 | `1x` - Explosives Crate |
 | `63` | $100,000 | 3 homes `/sethome` |
 | `64` | $100,000 | `64x` - Obsidian |
 | `65` | $100,000 | `1x` - Rankup Crate Key |
 | `66` | $100,000 | `50x` - Tokens |
 | `67` | $100,000 | `1x` - Weapon Crate |
-| `68` | $100,000 | N/A |
-| `69` | $100,000 | N/A |
+| `68` | $100,000 | `4x` - Hoppers |
+| `69` | $100,000 | `16x` - Blocks of Coal |
 | `70` | $100,000 | `1x` - Rankup Crate Key |
-| `71` | $115,000 | N/A |
+| `71` | $115,000 | `/warp drugs2` - Sell drugs for a better price|
 | `72` | $115,000 | `/kit fuel` - Fuel Kit |
-| `73` | $115,000 | N/A |
+| `73` | $115,000 | `5x` - Medkit |
 | `74` | $115,000 | `50x` - Tokens |
 | `75` | $115,000 | `1x` - Rankup Crate Key |
-| `76` | $115,000 | N/A |
-| `77` | $115,000 | N/A |
-| `78` | $115,000 | N/A |
+| `76` | $115,000 | `1x` - Beacon |
+| `77` | $115,000 | `1x` - Enderchest |
+| `78` | $115,000 | `12x` - Sticky Piston |
 | `79` | $115,000 | `1x` - Explosives Crate |
 | `80` | $115,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
 | `81` | $130,000 | `1x Elytra` |
@@ -99,4 +99,4 @@
 | `97` | $145,000 | `16x` - Diamonds |
 | `98` | $145,000 | `1x` - Explosives Crate |
 | `99` | $145,000 | `/craft` - Virtual Crafting Table |
-| `100` | $145,000 | `1x` - Rankup Crate Key<br>5 homes `/sethome`<br>`1x` - Dragon Head |
+| `100` | $145,000 | `1x` - Rankup Crate Key<br>5 homes `/sethome`<br>`1x` - Dragon Head<br>`3x` - Crystal Chest |
