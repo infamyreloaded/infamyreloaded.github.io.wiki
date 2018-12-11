@@ -8,20 +8,20 @@
 | `6` | $15,000 | `10x` - TNT |
 | `7` | $15,000 | `64x` - Oak Logs |
 | `8` | $15,000 | `6x` - Sticky Piston |
-| `9` | $15,000 | `1x` - M16A4 |
+| `9` | $15,000 | `5x` - Nametags |
 | `10` | $15,000 | `1x` - Rankup Crate Key |
-| `11` | $25,000 | N/A |
+| `11` | $25,000 | `/kit Fishing` - Fishing Kit |
 | `12` | $25,000 | `50x` - Tokens |
 | `13` | $25,000 | `16x` - Obsidian |
 | `14` | $25,000 | `1x` - Iron Tool set <br> - Efficiency 3<br> - Unbreaking 2 |
 | `15` | $25,000 | `1x` - Rankup Crate Key |
 | `16` | $25,000 | `1x` - Iron Armor Set<br> - Protection 3<br> - Unbreaking 2 |
-| `17` | $25,000 | `5x` - Nametags |
-| `18` | $25,000 | N/A |
+| `17` | $25,000 | `1x` - Weapon Crate |
+| `18` | $25,000 | `/kit food` - Food Kit |
 | `19` | $25,000 | 2 homes `/sethome` |
 | `20` | $25,000 | `1x` - Rankup Crate Key |
-| `21` | $40,000 | `/kit food` - Food kit |
-| `22` | $40,000 | N/A |
+| `21` | $40,000 | N/A |
+| `22` | $40,000 | `1x` - Explosives Crate |
 | `23` | $40,000 | `16x` - Obsidian |
 | `24` | $40,000 | `1x` - Resonant Satchel (Backpack) |
 | `25` | $40,000 | `1x` - Rankup Crate Key |
@@ -30,7 +30,7 @@
 | `28` | $40,000 | `32x` - TNT |
 | `29` | $40,000 | N/A |
 | `30` | $40,000 | `1x` - Rankup Crate Key  |
-| `31` | $55,000 | N/A |
+| `31` | $55,000 | `/kit dyes` - Dyes Kit |
 | `32` | $55,000 | N/A |
 | `33` | $55,000 | N/A |
 | `34` | $55,000 | `36x` - Obsidian |
@@ -38,9 +38,9 @@
 | `36` | $55,000 | `50x` - Tokens |
 | `37` | $55,000 | N/A |
 | `38` | $55,000 | N/A |
-| `39` | $55,000 | N/A |
+| `39` | $55,000 | `1x` - Explosives Crate |
 | `40` | $55,000 | `1x` - Rankup Crate Key |
-| `41` | $70,000 | N/A |
+| `41` | $70,000 | `1x` - Weapon Crate |
 | `42` | $70,000 | N/A |
 | `43` | $70,000 | N/A |
 | `44` | $70,000 | N/A |
@@ -48,12 +48,12 @@
 | `46` | $70,000 | `50x` - Tokens |
 | `47` | $70,000 | N/A |
 | `48` | $70,000 | `36x` - Obsidian |
-| `49` | $70,000 | N/A |
+| `49` | $70,000 | `/kit block` - Block Kit |
 | `50` | $70,000 | `1x` - Rankup Crate Key<br>`50x` - Tokens<br>`1x` - Crystal Chest |
 | `51` | $85,000 | `1x` - Diamond Tool set <br> - Efficiency 5<br> - Unbreaking 3 |
 | `52` | $85,000 | `1x` - Diamond Armor Set<br> - Protection 4<br>- Fire Prot 1<br> - Unbreaking 3 |
 | `53` | $85,000 | N/A |
-| `54` | $85,000 | N/A |
+| `54` | $85,000 | `1x` - Weapon Crate |
 | `55` | $85,000 | `1x` - Rankup Crate Key |
 | `56` | $85,000 | `50x` - Tokens |
 | `57` | $85,000 |  `32x` - TNT  |
@@ -66,22 +66,22 @@
 | `64` | $100,000 | `64x` - Obsidian |
 | `65` | $100,000 | `1x` - Rankup Crate Key |
 | `66` | $100,000 | `50x` - Tokens |
-| `67` | $100,000 | N/A |
+| `67` | $100,000 | `1x` - Weapon Crate |
 | `68` | $100,000 | N/A |
 | `69` | $100,000 | N/A |
 | `70` | $100,000 | `1x` - Rankup Crate Key |
 | `71` | $115,000 | N/A |
-| `72` | $115,000 | N/A |
+| `72` | $115,000 | `/kit fuel` - Fuel Kit |
 | `73` | $115,000 | N/A |
 | `74` | $115,000 | `50x` - Tokens |
 | `75` | $115,000 | `1x` - Rankup Crate Key |
 | `76` | $115,000 | N/A |
-| `77` | $115,000 | N/A |
+| `77` | $115,000 |  |
 | `78` | $115,000 | N/A |
-| `79` | $115,000 | N/A |
+| `79` | $115,000 | `1x` - Explosives Crate |
 | `80` | $115,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
 | `81` | $130,000 | `1x Elytra` |
-| `82` | $130,000 | N/A |
+| `82` | $130,000 | `1x` - Weapon Crate |
 | `83` | $130,000 | N/A |
 | `84` | $130,000 | `64x` - Obsidian |
 | `85` | $130,000 | `1x` - Rankup Crate Key |
@@ -90,13 +90,13 @@
 | `88` | $130,000 | N/A |
 | `89` | $130,000 | Color codes in chat `&6Awesome!` |
 | `90` | $130,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
-| `91` | $145,000 | N/A |
+| `91` | $145,000 | `1x` - Weapon Crate |
 | `92` | $145,000 | N/A |
-| `93` | $145,000 | N/A |
+| `93` | $145,000 | `/kit support` - Support Kit |
 | `94` | $145,000 | `50x` - Tokens |
 | `95` | $145,000 | `1x` - Rankup Crate Key |
 | `96` | $145,000 | N/A |
 | `97` | $145,000 | N/A |
-| `98` | $145,000 | N/A |
+| `98` | $145,000 | `1x` - Explosives Crate |
 | `99` | $145,000 | `/craft` - Virtual Crafting Table |
 | `100` | $145,000 | `1x` - Rankup Crate Key<br>5 homes `/sethome`<br>`1x` - Dragon Head |
