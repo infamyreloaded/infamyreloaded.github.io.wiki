@@ -51,7 +51,7 @@
 | `49` | $70,000 | `/kit block` - Block Kit |
 | `50` | $70,000 | `1x` - Rankup Crate Key<br>`50x` - Tokens<br>`1x` - Crystal Chest |
 | `51` | $85,000 | `1x` - Diamond Tool set <br> - Efficiency 5<br> - Unbreaking 3 |
-| `52` | $85,000 | `1x` - Diamond Armor Set<br> - Protection 4<br>- Fire Prot 1<br> - Unbreaking 3 |
+| `52` | $85,000 | `1x` - Diamond Armor Set<br> - Protection 4<br> - Unbreaking 3 |
 | `53` | $85,000 | 2000 Experience Points |
 | `54` | $85,000 | `1x` - Weapon Crate |
 | `55` | $85,000 | `1x` - Rankup Crate Key |
