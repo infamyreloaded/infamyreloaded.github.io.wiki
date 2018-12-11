@@ -20,23 +20,23 @@
 | `18` | $25,000 | `/kit food` - Food Kit |
 | `19` | $25,000 | 2 homes `/sethome` |
 | `20` | $25,000 | `1x` - Rankup Crate Key |
-| `21` | $40,000 | N/A |
+| `21` | $40,000 | `3x` - Diamonds |
 | `22` | $40,000 | `1x` - Explosives Crate |
 | `23` | $40,000 | `16x` - Obsidian |
 | `24` | $40,000 | `1x` - Resonant Satchel (Backpack) |
 | `25` | $40,000 | `1x` - Rankup Crate Key |
 | `26` | $40,000 | `50x` - Tokens |
-| `27` | $40,000 | N/A |
+| `27` | $40,000 | `64x` - Torches |
 | `28` | $40,000 | `32x` - TNT |
-| `29` | $40,000 | N/A |
+| `29` | $40,000 | `4x` - Hoppers |
 | `30` | $40,000 | `1x` - Rankup Crate Key  |
 | `31` | $55,000 | `/kit dyes` - Dyes Kit |
-| `32` | $55,000 | N/A |
-| `33` | $55,000 | N/A |
+| `32` | $55,000 | 2000 Experience Points |
+| `33` | $55,000 | `5x` - Creeper Spawn Eggs |
 | `34` | $55,000 | `36x` - Obsidian |
 | `35` | $55,000 | `1x` - Rankup Crate Key |
 | `36` | $55,000 | `50x` - Tokens |
-| `37` | $55,000 | N/A |
+| `37` | $55,000 | `1x` - Rubber Duck (Ride in style) |
 | `38` | $55,000 | N/A |
 | `39` | $55,000 | `1x` - Explosives Crate |
 | `40` | $55,000 | `1x` - Rankup Crate Key |
@@ -52,7 +52,7 @@
 | `50` | $70,000 | `1x` - Rankup Crate Key<br>`50x` - Tokens<br>`1x` - Crystal Chest |
 | `51` | $85,000 | `1x` - Diamond Tool set <br> - Efficiency 5<br> - Unbreaking 3 |
 | `52` | $85,000 | `1x` - Diamond Armor Set<br> - Protection 4<br>- Fire Prot 1<br> - Unbreaking 3 |
-| `53` | $85,000 | N/A |
+| `53` | $85,000 | 2000 Experience Points |
 | `54` | $85,000 | `1x` - Weapon Crate |
 | `55` | $85,000 | `1x` - Rankup Crate Key |
 | `56` | $85,000 | `50x` - Tokens |
@@ -60,8 +60,8 @@
 | `58` | $85,000 | N/A |
 | `59` | $85,000 | N/A |
 | `60` | $85,000 | `1x` - Rankup Crate Key |
-| `61` | $100,000 | N/A |
-| `62` | $100,000 | N/A |
+| `61` | $100,000 | `5x` - Creeper Spawn Eggs |
+| `62` | $100,000 | `4x` - Hoppers |
 | `63` | $100,000 | 3 homes `/sethome` |
 | `64` | $100,000 | `64x` - Obsidian |
 | `65` | $100,000 | `1x` - Rankup Crate Key |
@@ -76,27 +76,27 @@
 | `74` | $115,000 | `50x` - Tokens |
 | `75` | $115,000 | `1x` - Rankup Crate Key |
 | `76` | $115,000 | N/A |
-| `77` | $115,000 |  |
+| `77` | $115,000 | N/A |
 | `78` | $115,000 | N/A |
 | `79` | $115,000 | `1x` - Explosives Crate |
 | `80` | $115,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
 | `81` | $130,000 | `1x Elytra` |
 | `82` | $130,000 | `1x` - Weapon Crate |
-| `83` | $130,000 | N/A |
+| `83` | $130,000 | 5000 Experience Points |
 | `84` | $130,000 | `64x` - Obsidian |
 | `85` | $130,000 | `1x` - Rankup Crate Key |
 | `86` | $130,000 | `50x` - Tokens |
-| `87` | $130,000 | N/A |
-| `88` | $130,000 | N/A |
+| `87` | $130,000 | `4x` - Hoppers |
+| `88` | $130,000 | `5x` - Creeper Spawn Eggs |
 | `89` | $130,000 | Color codes in chat `&6Awesome!` |
 | `90` | $130,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
 | `91` | $145,000 | `1x` - Weapon Crate |
-| `92` | $145,000 | N/A |
+| `92` | $145,000 | `1x` - Minigun |
 | `93` | $145,000 | `/kit support` - Support Kit |
 | `94` | $145,000 | `50x` - Tokens |
 | `95` | $145,000 | `1x` - Rankup Crate Key |
-| `96` | $145,000 | N/A |
-| `97` | $145,000 | N/A |
+| `96` | $145,000 | `64x` - TNT |
+| `97` | $145,000 | `16x` - Diamonds |
 | `98` | $145,000 | `1x` - Explosives Crate |
 | `99` | $145,000 | `/craft` - Virtual Crafting Table |
 | `100` | $145,000 | `1x` - Rankup Crate Key<br>5 homes `/sethome`<br>`1x` - Dragon Head |
