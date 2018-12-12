@@ -89,7 +89,7 @@
 | `87` | $130,000 | `4x` - Hoppers |
 | `88` | $130,000 | `5x` - Creeper Spawn Eggs |
 | `89` | $130,000 | Color codes in chat `&6Awesome!` |
-| `90` | $130,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
+| `90` | $130,000 | `1x` - Rankup Crate Key |
 | `91` | $145,000 | `1x` - Weapon Crate |
 | `92` | $145,000 | `64x` - Xp Bottles | 
 | `93` | $145,000 | `/kit support` - Support Kit |
