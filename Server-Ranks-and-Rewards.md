@@ -62,7 +62,7 @@
 | `60` | $85,000 | `1x` - Rankup Crate Key |
 | `61` | $100,000 | `5x` - Creeper Spawn Eggs |
 | `62` | $100,000 | `1x` - Explosives Crate |
-| `63` | $100,000 | 3 homes `/sethome` |
+| `63` | $100,000 | 4 homes `/sethome` |
 | `64` | $100,000 | `64x` - Obsidian |
 | `65` | $100,000 | `1x` - Rankup Crate Key |
 | `66` | $100,000 | `50x` - Tokens |
