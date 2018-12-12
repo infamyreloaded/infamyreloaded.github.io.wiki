@@ -13,9 +13,9 @@
 | `11` | $25,000 | `/kit Fishing` - Fishing Kit |
 | `12` | $25,000 | `50x` - Tokens |
 | `13` | $25,000 | `16x` - Obsidian |
-| `14` | $25,000 | `1x` - Iron Tool set <br> - Efficiency 3<br> - Unbreaking 2 |
+| `14` | $25,000 | `32x` - Coal |
 | `15` | $25,000 | `1x` - Rankup Crate Key |
-| `16` | $25,000 | `1x` - Iron Armor Set<br> - Protection 3<br> - Unbreaking 2 |
+| `16` | $25,000 | `10x` - TNT |
 | `17` | $25,000 | `1x` - Weapon Crate |
 | `18` | $25,000 | `/kit food` - Food Kit |
 | `19` | $25,000 | 2 homes `/sethome` |
@@ -49,9 +49,9 @@
 | `47` | $70,000 | `32x` - Lapis Lazuli |
 | `48` | $70,000 | `36x` - Obsidian |
 | `49` | $70,000 | `/kit block` - Block Kit |
-| `50` | $70,000 | `1x` - Rankup Crate Key<br>`50x` - Tokens<br>`1x` - Crystal Chest |
-| `51` | $85,000 | `1x` - Diamond Tool set <br> - Efficiency 5<br> - Unbreaking 3 |
-| `52` | $85,000 | `1x` - Diamond Armor Set<br> - Protection 4<br> - Unbreaking 3 |
+| `50` | $70,000 | `1x` - Rankup Crate Key |
+| `51` | $85,000 | `32x` - Obsidian |
+| `52` | $85,000 | `50x` - Tokens |
 | `53` | $85,000 | 2000 Experience Points |
 | `54` | $85,000 | `1x` - Weapon Crate |
 | `55` | $85,000 | `1x` - Rankup Crate Key |
