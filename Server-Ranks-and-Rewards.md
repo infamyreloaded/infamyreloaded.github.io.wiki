@@ -18,7 +18,7 @@
 | `16` | $25,000 | `10x` - TNT |
 | `17` | $25,000 | `1x` - Weapon Crate |
 | `18` | $25,000 | `/kit food` - Food Kit |
-| `19` | $25,000 | 2 homes `/sethome` |
+| `19` | $25,000 | 3 homes `/sethome` |
 | `20` | $25,000 | `1x` - Rankup Crate Key |
 | `21` | $40,000 | `3x` - Diamonds |
 | `22` | $40,000 | `1x` - Explosives Crate |
