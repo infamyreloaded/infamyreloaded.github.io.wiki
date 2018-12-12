@@ -79,7 +79,7 @@
 | `77` | $115,000 | `1x` - Enderchest |
 | `78` | $115,000 | `12x` - Sticky Piston |
 | `79` | $115,000 | `1x` - Explosives Crate |
-| `80` | $115,000 | `1x` - Rankup Crate Key<br>4 homes `/sethome` |
+| `80` | $115,000 | `1x` - Rankup Crate Key |
 | `81` | $130,000 | `1x Elytra` |
 | `82` | $130,000 | `1x` - Weapon Crate |
 | `83` | $130,000 | 5000 Experience Points |
