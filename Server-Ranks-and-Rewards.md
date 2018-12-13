@@ -18,7 +18,7 @@ In order to rank up, type `/rankup` in-game. If you meet the requirements, you w
 | `14` | $25,000 | `32x` - Coal |
 | `15` | $25,000 | `1x` - Rankup Crate Key |
 | `16` | $25,000 | `10x` - TNT |
-| `17` | $25,000 | `1x` - Weapon Crate |
+| `17` | $25,000 | `1x` - Explosives Crate |
 | `18` | $25,000 | `/kit food` - Food Kit |
 | `19` | $25,000 | 3 homes `/sethome` |
 | `20` | $25,000 | `1x` - Rankup Crate Key |
@@ -42,7 +42,7 @@ In order to rank up, type `/rankup` in-game. If you meet the requirements, you w
 | `38` | $55,000 | `32x` - Iron Ingot |
 | `39` | $55,000 | `1x` - Explosives Crate |
 | `40` | $55,000 | `1x` - Rankup Crate Key |
-| `41` | $70,000 | `1x` - Weapon Crate |
+| `41` | $70,000 | `6x` - Diamonds |
 | `42` | $70,000 | `3x` - White Elevator |
 | `43` | $70,000 | `8x` - Sticky Piston |
 | `44` | $70,000 | `3x` - Medkit |
@@ -55,7 +55,7 @@ In order to rank up, type `/rankup` in-game. If you meet the requirements, you w
 | `51` | $85,000 | `32x` - Obsidian |
 | `52` | $85,000 | `50x` - Tokens |
 | `53` | $85,000 | 2000 Experience Points |
-| `54` | $85,000 | `1x` - Weapon Crate |
+| `54` | $85,000 | `1x` - Explosives Crate |
 | `55` | $85,000 | `1x` - Rankup Crate Key |
 | `56` | $85,000 | `50x` - Tokens |
 | `57` | $85,000 |  `32x` - TNT  |
@@ -68,7 +68,7 @@ In order to rank up, type `/rankup` in-game. If you meet the requirements, you w
 | `64` | $100,000 | `64x` - Obsidian |
 | `65` | $100,000 | `1x` - Rankup Crate Key |
 | `66` | $100,000 | `50x` - Tokens |
-| `67` | $100,000 | `1x` - Weapon Crate |
+| `67` | $100,000 | `1x` - Explosives Crate |
 | `68` | $100,000 | `4x` - Hoppers |
 | `69` | $100,000 | `16x` - Blocks of Coal |
 | `70` | $100,000 | `1x` - Rankup Crate Key |
@@ -83,7 +83,7 @@ In order to rank up, type `/rankup` in-game. If you meet the requirements, you w
 | `79` | $115,000 | `1x` - Explosives Crate |
 | `80` | $115,000 | `1x` - Rankup Crate Key |
 | `81` | $130,000 | `1x Elytra` |
-| `82` | $130,000 | `1x` - Weapon Crate |
+| `82` | $130,000 | `1x` - Explosives Crate |
 | `83` | $130,000 | 5000 Experience Points |
 | `84` | $130,000 | `64x` - Obsidian |
 | `85` | $130,000 | `1x` - Rankup Crate Key |
@@ -92,7 +92,7 @@ In order to rank up, type `/rankup` in-game. If you meet the requirements, you w
 | `88` | $130,000 | `5x` - Creeper Spawn Eggs |
 | `89` | $130,000 | Color codes in chat `&6Awesome!` |
 | `90` | $130,000 | `1x` - Rankup Crate Key |
-| `91` | $145,000 | `1x` - Weapon Crate |
+| `91` | $145,000 | `1x` - Explosives Crate |
 | `92` | $145,000 | `64x` - Xp Bottles | 
 | `93` | $145,000 | `/kit support` - Support Kit |
 | `94` | $145,000 | `50x` - Tokens |
