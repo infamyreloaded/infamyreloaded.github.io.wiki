@@ -90,7 +90,7 @@ In order to rank up, type `/ru check` in-game. If you meet the requirements, you
 | `86` | $130,000 | `50x` - Tokens |
 | `87` | $130,000 | `4x` - Hoppers |
 | `88` | $130,000 | `5x` - Creeper Spawn Eggs |
-| `89` | $130,000 | Color codes in chat `&6Awesome!` |
+| `89` | $130,000 |  |
 | `90` | $130,000 | `1x` - Rankup Crate Key |
 | `91` | $145,000 | `1x` - Explosives Crate |
 | `92` | $145,000 | `64x` - Xp Bottles | 
