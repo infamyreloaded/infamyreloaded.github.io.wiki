@@ -2,11 +2,11 @@ In order to rank up, type `/ru check` in-game. If you meet the requirements, you
 
 | Rank #  | Cost | Reward(s)
 | ---| ---| ---|
-| `1` | Default | N/A |
-| `2` | $10,000 | `/um` - Buy items from the global market |
-| `3` | $10,000 | 2 homes `/sethome` <br>`32x` - Coal|
+| `1` | Default | `/um` - Buy items from the global market |
+| `2` | $10,000 | `32x` - Torches |
+| `3` | $10,000 | `/um add` - Add items to the global market. |
 | `4` | $10,000 | `16x` - Iron Ingot |
-| `5` | $10,000 | `/um add` - Add items to the global market. <br>`10x` - Obsidian|
+| `5` | $10,000 | 3 homes `/sethome` <br>`32x` - Coal <br>`10x` - Obsidian|
 | `6` | $15,000 | `10x` - TNT |
 | `7` | $15,000 | `64x` - Oak Logs |
 | `8` | $15,000 | `6x` - Sticky Piston |
@@ -19,16 +19,16 @@ In order to rank up, type `/ru check` in-game. If you meet the requirements, you
 | `15` | $25,000 | `1x` - Rankup Crate Key |
 | `16` | $25,000 | `10x` - TNT |
 | `17` | $25,000 | `1x` - Explosives Crate |
-| `18` | $25,000 | `/kit food` - Food Kit |
-| `19` | $25,000 | 3 homes `/sethome` |
+| `18` | $25,000 | `/kit food2` - Food2 Kit |
+| `19` | $25,000 | 4 homes `/sethome` |
 | `20` | $25,000 | `1x` - Rankup Crate Key |
-| `21` | $40,000 | `3x` - Diamonds |
+| `21` | $40,000 | `8x` - Diamonds |
 | `22` | $40,000 | `1x` - Explosives Crate |
 | `23` | $40,000 | `16x` - Obsidian |
 | `24` | $40,000 | `1x` - Reinforced Satchel (Backpack) |
 | `25` | $40,000 | `1x` - Rankup Crate Key |
 | `26` | $40,000 | `50x` - Tokens |
-| `27` | $40,000 | `64x` - Torches |
+| `27` | $40,000 | `5x` - Creeper Spawn Eggs |
 | `28` | $40,000 | `32x` - TNT |
 | `29` | $40,000 | `4x` - Hoppers |
 | `30` | $40,000 | `1x` - Rankup Crate Key  |
@@ -64,7 +64,7 @@ In order to rank up, type `/ru check` in-game. If you meet the requirements, you
 | `60` | $85,000 | `1x` - Rankup Crate Key |
 | `61` | $100,000 | `5x` - Creeper Spawn Eggs |
 | `62` | $100,000 | `1x` - Explosives Crate |
-| `63` | $100,000 | 4 homes `/sethome` |
+| `63` | $100,000 | 5 homes `/sethome` |
 | `64` | $100,000 | `64x` - Obsidian |
 | `65` | $100,000 | `1x` - Rankup Crate Key |
 | `66` | $100,000 | `50x` - Tokens |
@@ -90,7 +90,7 @@ In order to rank up, type `/ru check` in-game. If you meet the requirements, you
 | `86` | $130,000 | `50x` - Tokens |
 | `87` | $130,000 | `4x` - Hoppers |
 | `88` | $130,000 | `5x` - Creeper Spawn Eggs |
-| `89` | $130,000 |  |
+| `89` | $130,000 | `16x` - Golden Apple |
 | `90` | $130,000 | `1x` - Rankup Crate Key |
 | `91` | $145,000 | `1x` - Explosives Crate |
 | `92` | $145,000 | `64x` - Xp Bottles | 
@@ -101,4 +101,4 @@ In order to rank up, type `/ru check` in-game. If you meet the requirements, you
 | `97` | $145,000 | `16x` - Diamonds |
 | `98` | $145,000 | `1x` - Explosives Crate |
 | `99` | $145,000 | `/craft` - Virtual Crafting Table |
-| `100` | $145,000 | `1x` - Rankup Crate Key<br>5 homes `/sethome`<br>`1x` - Dragon Head<br>`3x` - Crystal Chest |
+| `100` | $145,000 | `1x` - Rankup Crate Key<br>6 homes `/sethome`<br>`1x` - Dragon Head<br>`3x` - Crystal Chest |
