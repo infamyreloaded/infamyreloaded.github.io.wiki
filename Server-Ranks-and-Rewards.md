@@ -1,4 +1,4 @@
-In order to rank up, type `/ru check` in-game. If you meet the requirements, you will rank up and be given the rewards.
+**Ranking up sometimes happens automatically.** In order to rank up, type `/ru check` in-game. If you meet the requirements, you will rank up and be given the rewards.
 
 | Rank #  | Cost | Reward(s)
 | ---| ---| ---|
