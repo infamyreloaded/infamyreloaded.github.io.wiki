@@ -30,7 +30,7 @@ Running a 32bit Java version on a 64bit Operating System will prevent you from a
 9. Click the dropdown called Memory and select an option that's greater than 2gbs. We recommend running 4gbs!
 
 ## I time out when I connect to the server.
-Try these fixes if your having issues timing out. This happens because your system cannot process everything before the default timeout time of 30 seconds.
+Try these fixes if you're having issues timing out. This happens because your system cannot process everything before the default timeout time of 30 seconds.
 
 1. Open the Technic Launcher and click **Launcher Options** on the top right.
 2. Click on the tab **Java Settings**
