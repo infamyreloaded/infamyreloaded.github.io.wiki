@@ -9,7 +9,7 @@
 2. In the top left corner where it says `Add Pack or Search`, paste this in `http://api.technicpack.net/modpack/totalwarcraft-factions`
 3. Then click install
 4. Once installed change the ram amount to 3 or more. `*WARNING* THIS VALUE CANNOT BE MORE THAN HALF OF YOUR SYSTEM TOTAL RAM`. We recommend allocating 4 or more.
-5. If you cant chance the allocated ram to more then 1gb then you need to upgrade your java version to 64bit!
+5. If you can't change allocated ram to more then 1gb then you need to upgrade your java version to 64bit!
 
 ### Updating Java to 64bit
 Running a 32bit Java version on a 64bit Operating System will prevent you from allocating more than 1GB of ram to the Technic launcher.
