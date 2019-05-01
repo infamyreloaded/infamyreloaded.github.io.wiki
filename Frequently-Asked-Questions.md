@@ -22,3 +22,12 @@ Running a 32bit Java version on a 64bit Operating System will prevent you from a
 7. Click on the tab called Java Settings
 8. Click on the dropdown called Minecraft Java Version and select the option that says 1.8_181 64-Bit.
 9. Click the dropdown called Memory and select an option that's greater than 2gbs. We recommend running 4gbs!
+
+## I time out when I connect to the server.
+Try these fixes if your having issues timing out. This happens because your system cannot process everything before the default timeout time of 30 seconds.
+
+1. Open the Technic Launcher and click **Launcher Options** on the top right.
+2. Click on the tab **Java Settings**
+3. Add `-Dfml.readTimeout=60` where it says **Java Args**.
+4. Start the modpack
+5. If you still time out, add `-Dfml.readTimeout=120` instead.
