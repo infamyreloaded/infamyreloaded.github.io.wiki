@@ -14,6 +14,8 @@ If you still crash after that, then there is some other issue. Have you added an
 
 If you are using **Optifine** make sure you use `OptiFine_1.12.2_HD_U_E3`. You are free to try other versions, but they might crash. 
 
+If you still crash, send your crash log in `#support` on our discord server.
+
 ## How do I upgrade my Java version to 64 bit?
 Running a 32bit Java version on a 64bit Operating System will prevent you from allocating more than 1GB of ram to the Technic launcher.
 **In order to update to Java 8 64-Bit, please follow these instructions:**
