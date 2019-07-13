@@ -5,11 +5,11 @@ To rankup type `/ru rankup`
 
 | Rank #  | Playtime | Total | Reward(s)
 | ---| ---| ---| ---|
-| `1` | Default | `/um` - Buy items from the global market |
+| `1` | Default | N/A | `/um` - Buy items from the global market |
 | `2` | 1 Hour | 1 Hour | `32x` - Torches |
-| `3` | 1 Hour | 1 Hour | `/um add` - Add items to the global market. |
-| `4` | 1 Hour | 1 Hour | `16x` - Iron Ingot |
-| `5` | 1 Hour | 1 Hour | 3 homes `/sethome` <br>`32x` - Coal <br>`10x` - Obsidian|
+| `3` | 1 Hour | 2 Hour | `/um add` - Add items to the global market. |
+| `4` | 1 Hour | 3 Hour | `16x` - Iron Ingot |
+| `5` | 1 Hour | 4 Hour | 3 homes `/sethome` <br>`32x` - Coal <br>`10x` - Obsidian|
 | `6` | 1 Hour | 1 Hour | `10x` - TNT |
 | `7` | 1 Hour | 1 Hour | `64x` - Oak Logs |
 | `8` | 1 Hour | 1 Hour | `6x` - Sticky Piston |
