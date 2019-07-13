@@ -1,5 +1,7 @@
 ## Welcome to the Infamy Reloaded Wiki!
 
+The wiki is currently being revamped for the next major update. If you see this, message Turner to maybe get something.
+
 
 ## THE WIKI IS VERY MUCH A WORK IN PROGRESS
 
