@@ -3,7 +3,7 @@ As you play you will accumulate playtime. Once the certain playtime is met you w
 **If you were not granted keys when you ranked up, please take a screenshot and contact an admin.**
 
 | Rank # | Reward(s)
-| ---| ---| ---| ---|
+| ---| ---|
 | `1` |`/um` - Buy items from the global market |
 | `2` | `32x` - Torches |
 | `3` | `/um add` - Add items to the global market. |
