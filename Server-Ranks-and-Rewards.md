@@ -5,7 +5,7 @@ As you play you will accumulate playtime. Once the certain playtime is met you w
 | Rank # | Reward(s)
 | ---| ---|
 | `1` | `1` home<br>`/um` - 5 item limit |
-| `2` | 10 XP Levels<br>$2,500<br>Crate Key<br> * Rankup<br> * Crate Key Tools |
+| `2` | 10 XP Levels<br>$2,500<br>Crate Key<br> *Rankup<br> *Crate Key Tools |
 | `3` | `/um add` - Add items to the global market. |
 | `4` | `16x` - Iron Ingot |
 | `5` | 3 homes `/sethome` <br>`32x` - Coal <br>`10x` - Obsidian|
