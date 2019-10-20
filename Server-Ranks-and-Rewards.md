@@ -8,8 +8,8 @@ As you play you will accumulate playtime. Once the certain playtime is met you w
 | `2` | 10 XP Levels<br>`$2,500`<br>`1x` Rankup Key<br>`1x` Tools Key |
 | `3` | 15 XP Levels<br>`$4,500`<br>`1x` Rankup Key<br>`1x` Enchanting Key |
 | `4` | `2` homes<br>20 XP Levels<br>`$6,500`<br>`1x` Rankup Key<br>`1x` Weapons Key |
-| `5` | 25 XP Levels<br>`$8,500`<br>[Poor] Title `/titles`<br>`1x` Rankup Key<br>`1x` Armor Key |
-| `6` | `10x` - TNT |
+| `5` | 1 time kit `/kit mestorage`<br>New trail `/crazymenu`<br>25 XP Levels<br>`$8,500`<br>[Poor] Title `/titles`<br>`1x` Rankup Key<br>`1x` Armor Key |
+| `6` | 30 XP Levels<br>`$10,000`<br>Title `/titles`<br>`1x` Rankup Key<br>`1x` Armor Key |
 | `7` | `64x` - Oak Logs |
 | `8` | `6x` - Sticky Piston |
 | `9` | `5x` - Nametags |
