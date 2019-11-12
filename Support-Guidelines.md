@@ -2,19 +2,18 @@ We appreciate you reaching out and reporting any issue you have with the server 
 
 **Please follow some of these guidelines when posting support requests.**
 
-*     Be descriptive! The more info we have, the easier it is for us to track down.
-*     Get to the point
-*     Explain your problem clearly
-*     Don't post the same support issue multiple times
-*     Include the information below if relevant
+* Be descriptive! The more info we have, the easier it is for us to track down.
+* Get to the point
+* Explain your problem clearly
+* Don't post the same support issue multiple times
+* Include the information below if relevant
 
 **Please include**
 
-*     Minecraft Name:
-*     Date of issue: Please provide if you are reporting a server crash
-*     The issue: Be as descriptive as possible
-*     Images: Please use Imgur and paste the link here
-
+* Minecraft Name:
+* Date of issue: Please provide if you are reporting a server crash
+* The issue: Be as descriptive as possible
+* Images: Please use Imgur and paste the link here
 
 **For some issues staff may ask you to provide a crash report.**
 
