@@ -30,10 +30,12 @@ Running a 32bit Java version on a 64bit Operating System will prevent you from a
 9. Click the dropdown called Memory and select an option that's greater than 2gbs. We recommend running 4gbs!
 
 ## "Timed Out" when connecting to the server.
-Try these fixes if you're having issues timing out. This happens because your system cannot process everything before the default timeout time of 30 seconds.
+This happens when the client isn't able to connect within the default Minecraft timeout threshold. It can be caused by slow internet, slow computer, being incredibly far away from the server location and loading into an area that has lots and lots of machines in it.
 
 1. Open the Technic Launcher and click **Launcher Options** on the top right.
 2. Click on the tab **Java Settings**
 3. Add `-Dfml.readTimeout=60` where it says **Java Args**.
 4. Start the modpack
-5. If you still time out, add `-Dfml.readTimeout=120` instead.
+5. If you still time out, change it to `-Dfml.readTimeout=120` instead.
+
+![](https://i.imgur.com/PiMlVBL.png)
