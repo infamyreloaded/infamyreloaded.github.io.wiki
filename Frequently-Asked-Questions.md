@@ -14,6 +14,7 @@ If you haven't allocated 3gbs or more of ram, do that first. We recommend using 
 
 If you still crash after that, then there is some other issue. Have you added any extra mods? If so remove those and try to start the pack. If it works, then that extra mod was the problem. Also be sure you are only using whitelisted mods and those are located in the `#whitelisted-mods` channel on our discord server.
 
+If you are still crashing, please ask us in our Discord support channel. Be sure to follow the [support guidelines](https://github.com/infamyreloaded/infamyreloaded.github.io/wiki/Support-Guidelines).
 
 ## How do I upgrade my Java version to 64 bit?
 Running a 32bit Java version on a 64bit Operating System will prevent you from allocating more than 1GB of ram to the Technic launcher.
@@ -28,7 +29,7 @@ Running a 32bit Java version on a 64bit Operating System will prevent you from a
 8. Click on the dropdown called Minecraft Java Version and select the option that says 1.8_181 64-Bit.
 9. Click the dropdown called Memory and select an option that's greater than 2gbs. We recommend running 4gbs!
 
-## I time out when I connect to the server.
+## "Timed Out" when connecting to the server.
 Try these fixes if you're having issues timing out. This happens because your system cannot process everything before the default timeout time of 30 seconds.
 
 1. Open the Technic Launcher and click **Launcher Options** on the top right.
