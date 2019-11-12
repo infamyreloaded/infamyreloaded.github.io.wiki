@@ -1,8 +1,11 @@
 ## Welcome to the Infamy Reloaded Wiki!
 
 Official Discord: [Discord.gg/SWYRUGy](https://discordapp.com/invite/SWYRUGy)
+
 Technic Page: [Infamy Reloaded](https://www.technicpack.net/modpack/totalwarcraft-factions.1330533)
+
 Curseforge Page: (Coming Soon)
+
 Donation Store: [Everything goes back into the server](http://infamy.craftingstore.net/)
 
 
