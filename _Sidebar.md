@@ -7,10 +7,10 @@
   * CurseForge (Coming Soon)
 * [Frequently Asked Questions](https://github.com/infamyreloaded/infamyreloaded.github.io/wiki/Frequently-Asked-Questions)
 
-### User Commands
-* Basic Commands
-* Factions
-* Jobs
+### Important Information
+* In-game Rank System
+* Rewards Program
 * Voting Info
-  * Voting Rewards
+* Donation Info
+  
 
