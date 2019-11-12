@@ -4,6 +4,7 @@
 * Technic Page: [Infamy Reloaded](https://www.technicpack.net/modpack/totalwarcraft-factions.1330533)
 * Curseforge Page: (Coming Soon)
 * Donation Store: [Everything goes back into the server](http://infamy.craftingstore.net/)
+* Report a Bug: [Issue Tracker](https://github.com/Trnrr/infamy-reloaded-issue-tracker/issues)
 
 
 ### Installing the modpack via the Technic Launcher
