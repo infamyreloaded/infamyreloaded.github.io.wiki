@@ -15,7 +15,8 @@ We appreciate you reaching out and reporting any issue you have with the server 
 * The issue: Be as descriptive as possible
 * Images: Please use Imgur and paste the link here
 
-**For some issues staff may ask you to provide a crash report.**
+
+## **For some issues staff may ask you to provide a crash report.**
 
 The crash report can be found by going to the modpacks directory and looking in the folders crash-reports & logs.
 To get there, click **Modpack Options** > **Open**
