@@ -1,3 +1,5 @@
+![Infamy Reloaded Wiki Logo](https://i.imgur.com/D90q4kU.jpg)
+
 ## Welcome to the Infamy Reloaded Wiki!
 
 * Official Discord: [Discord.gg/SWYRUGy](https://discordapp.com/invite/SWYRUGy)
