@@ -3,7 +3,7 @@ With Infamy 3.0 we are introducing a new in-game Rankup System. As you play you 
 View rank rewards here: https://docs.google.com/spreadsheets/d/1Yj-y6mMrVpe8dxOWCnCpcw3CWjspZT4GybSURoLEVPg/edit#gid=0
 
 ### Notes
-* If you were not granted a key, please take a screenshot and contact an admin/.
+* If you were not granted a key, please take a screenshot and contact an admin.
 * Trails can be accessed by /crazymenu
 * Universal Market can be accessed by /um (CURRENTLY BEING FIXED)
 * Rank rewards are subject to change at any time.
