@@ -8,13 +8,12 @@
 5. If you can't change allocated ram to more then 1gb then you need to upgrade your java version to 64bit!
 
 ## The Modpack crashes on startup
-If you haven't allocated 3gbs or more ram, do that first. We recommend using 4-6gbs. If you can't allocate more than 1gb of ram to the technic launcher, you need to install [64bit Java](https://github.com/infamyreloaded/infamyreloaded.github.io/wiki/Frequently-Asked-Questions#how-do-i-upgrade-my-java-version-to-64-bit).
+If you haven't allocated 3gbs or more of ram, do that first. We recommend using 4gbs for the pack. If you can't allocate more than 1gb of ram to the Technic Launcher, you need to install [64bit Java](https://github.com/infamyreloaded/infamyreloaded.github.io/wiki/Frequently-Asked-Questions#how-do-i-upgrade-my-java-version-to-64-bit).
+
+![](https://i.imgur.com/sOMWar4.png)
 
 If you still crash after that, then there is some other issue. Have you added any extra mods? If so remove those and try to start the pack. If it works, then that extra mod was the problem. Also be sure you are only using whitelisted mods and those are located in the `#whitelisted-mods` channel on our discord server.
 
-If you are using **Optifine** make sure you use `OptiFine_1.12.2_HD_U_E3`. You are free to try other versions, but they might crash. 
-
-If you still crash, send your crash log in `#support` on our discord server.
 
 ## How do I upgrade my Java version to 64 bit?
 Running a 32bit Java version on a 64bit Operating System will prevent you from allocating more than 1GB of ram to the Technic launcher.
