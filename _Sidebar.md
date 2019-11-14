@@ -9,7 +9,7 @@
 ### Important Information
 * [In-game Rank System](https://github.com/infamyreloaded/infamyreloaded.github.io/wiki/Server-Ranks-and-Rewards)
 * Rewards Program
-* Voting Info
-* Donation Info
+* [Voting Links](https://github.com/infamyreloaded/infamyreloaded.github.io/wiki/Voting)
+* [Donation Store](infamy.craftingstore.com)
   
 
