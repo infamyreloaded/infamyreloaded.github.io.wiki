@@ -10,6 +10,6 @@
 * [In-game Rank System](https://github.com/infamyreloaded/infamyreloaded.github.io/wiki/Server-Ranks-and-Rewards)
 * Rewards Program
 * [Voting Links](https://github.com/infamyreloaded/infamyreloaded.github.io/wiki/Voting)
-* [Donation Store](https://infamy.craftingstore.com)
+* [Donation Store](http://infamy.craftingstore.com)
   
 
