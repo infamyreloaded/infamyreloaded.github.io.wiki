@@ -1,4 +1,4 @@
-## You can vote every 24 hours at the links below. Each time you vote you get money and randomized key tiers!
+**You can vote every 24 hours at the links below. Each time you vote you get money and randomized key tiers!**
 * https://minecraft-mp.com/server/214534/vote/
 * https://topg.org/Minecraft/in-507201
 * https://minecraft-server.net/vote/Infamy/
